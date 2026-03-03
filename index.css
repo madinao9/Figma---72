@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0c0c0c;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.logo span {
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ccc;
+}
+
+.btn-outline {
+  background: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.hero-left h1 {
+  font-size: 60px;
+  line-height: 1.2;
+}
+
+.hero-left span {
+  color: #ff6a2b;
+}
+
+.hero-right {
+  max-width: 400px;
+}
+
+.hero-right p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.btn-main {
+  background: #ff6a2b;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.stats {
+  display: flex;
+  gap: 30px;
+}
+
+.stats h3 {
+  font-size: 24px;
+}
+
+.stats p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* IMAGE SECTION */
+.image-section {
+  position: relative;
+  margin: 0 80px 80px;
+}
+
+.image-section img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.search-box {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  display: flex;
+  padding: 10px;
+  border-radius: 30px;
+  width: 70%;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px;
+}
+
+.search-box button {
+  background: #ff6a2b;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.homiy {
+  display: flex;
+  padding-top: 50px;
+  background-color: white;
+  padding-bottom: 50px;
+  gap: 50px;
+}
+.homiy img {
+  width: 630px;
+}
+.homiy p {
+  color: black;
+  margin-left: 80px;
+  font-size: 20px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.line {
+  background-color: rgb(195, 191, 191);
+  height: 2px;
+  margin-left: 80px;
+  width: 800px;
+}
+main {
+  width: 100%;
+  height: 300px;
+  background-color: white;
+}
